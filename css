@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #b30000;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Kartīte */
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px 60px;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px solid #0a7a2f;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    z-index: 2;
+}
+
+/* SNIEGS */
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.snow span {
+    position: absolute;
+    top: -10%;
+    color: white;
+    opacity: 0.8;
+    animation: fall linear infinite;
+}
+
+/* ✅ DIFFERENT START TIMES */
+.snow span:nth-child(1)  { left: 3%;  font-size: 14px; animation-duration: 12s; animation-delay: -1s; }
+.snow span:nth-child(2)  { left: 7%;  font-size: 18px; animation-duration: 9s;  animation-delay: -4s; }
+.snow span:nth-child(3)  { left: 12%; font-size: 12px; animation-duration: 11s; animation-delay: -7s; }
+.snow span:nth-child(4)  { left: 18%; font-size: 22px; animation-duration: 8s;  animation-delay: -3s; }
+.snow span:nth-child(5)  { left: 23%; font-size: 16px; animation-duration: 10s; animation-delay: -6s; }
+
+.snow span:nth-child(6)  { left: 30%; font-size: 20px; animation-duration: 9.5s; animation-delay: -5s; }
+.snow span:nth-child(7)  { left: 35%; font-size: 13px; animation-duration: 12s; animation-delay: -8s; }
+.snow span:nth-child(8)  { left: 40%; font-size: 17px; animation-duration: 10.5s; animation-delay: -2s; }
+.snow span:nth-child(9)  { left: 46%; font-size: 24px; animation-duration: 8.5s; animation-delay: -7s; }
+.snow span:nth-child(10) { left: 52%; font-size: 15px; animation-duration: 11s; animation-delay: -4s; }
+
+.snow span:nth-child(11) { left: 58%; font-size: 19px; animation-duration: 9s;  animation-delay: -6s; }
+.snow span:nth-child(12) { left: 63%; font-size: 12px; animation-duration: 13s; animation-delay: -9s; }
+.snow span:nth-child(13) { left: 69%; font-size: 21px; animation-duration: 8s;  animation-delay: -3s; }
+.snow span:nth-child(14) { left: 75%; font-size: 16px; animation-duration: 10s; animation-delay: -5s; }
+.snow span:nth-child(15) { left: 80%; font-size: 14px; animation-duration: 12s; animation-delay: -7s; }
+
+.snow span:nth-child(16) { left: 85%; font-size: 23px; animation-duration: 9s;  animation-delay: -4s; }
+.snow span:nth-child(17) { left: 89%; font-size: 18px; animation-duration: 11s; animation-delay: -8s; }
+.snow span:nth-child(18) { left: 93%; font-size: 12px; animation-duration: 14s; animation-delay: -10s; }
+.snow span:nth-child(19) { left: 96%; font-size: 20px; animation-duration: 9.5s; animation-delay: -6s; }
+.snow span:nth-child(20) { left: 99%; font-size: 15px; animation-duration: 11.5s; animation-delay: -5s; }
+
+/* ✅ REAL FALLING ANIMATION */
+@keyframes fall {
+    0%   { transform: translateY(-15vh); }
+    100% { transform: translateY(115vh); }
+}
+
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Ziemassvētku apsveikums</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SNIEGS -->
+    <div class="snow">
+        <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+        <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+    </div>
+
+    <!-- KARTĪTE -->
+    <div class="card">
+        <h1>Priecīgus Ziemassvētkus!</h1>
+        <div class="tree">🎄</div>
+        <p>
+            Lai šie svētki nes mieru,<br>
+            prieku un siltumu Tavā sirdī!
+        </p>
+        <div class="footer">❄️ Ar sirsnīgiem sveicieniem ❄️</div>
+    </div>
+
+</body>
+</html>
